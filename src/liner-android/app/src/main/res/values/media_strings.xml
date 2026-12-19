@@ -1,0 +1,4 @@
+<resources>
+    <string name="media_like">Like</string>
+    <string name="media_unlike">Unlike</string>
+</resources>

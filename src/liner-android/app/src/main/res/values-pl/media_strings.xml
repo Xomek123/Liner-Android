@@ -1,0 +1,4 @@
+<resources>
+    <string name="media_like">Polub</string>
+    <string name="media_unlike">Usuń polubienie</string>
+</resources>
